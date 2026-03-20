@@ -3,6 +3,7 @@ import 'network_capability_platform_interface.dart';
 class NetworkCapability {
   static String WIFI = 'WIFI';
   static String SIM = 'SIM';
+  static String LAN = 'LAN';
 
   static Future<String?> getPlatformVersion() {
     return NetworkCapabilityPlatform.instance.getPlatformVersion();
